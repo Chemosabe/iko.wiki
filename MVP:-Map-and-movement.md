@@ -32,3 +32,5 @@ caff6f - 31-40
 b4ff6f - 21-30
 aaff6f - 11-20
 aaffa0 - 1-10
+
+Temperature range is also identified using colour, with white for arctic - Blue for tundra - light blue for temperate - green for dedicious - ochre for mediteranean - Yellowish for dessert/Scrubland - Jungle 
